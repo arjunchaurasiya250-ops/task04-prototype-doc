@@ -1,0 +1,4 @@
+test_id,test_name,expected_result,actual_result,status,evidence
+T01,Wiring verification,Table and diagram match,Table and diagram match,PASS,evidence/T01.png
+T02,Data flow verification,All stages in order,All stages in order,PASS,evidence/T02.png
+T03,Limitations verification,All limitations documented,All limitations documented,PASS,evidence/T03.png
